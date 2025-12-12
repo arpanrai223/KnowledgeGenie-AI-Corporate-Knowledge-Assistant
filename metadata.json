@@ -1,0 +1,5 @@
+{
+  "name": "KnowledgeGenie",
+  "description": "AI Corporate Knowledge Assistant for querying documents, images, and data.",
+  "requestFramePermissions": []
+}
